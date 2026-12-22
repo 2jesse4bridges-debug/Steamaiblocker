@@ -13,3 +13,6 @@ Limitations: this is an early prototype, not yet verified on a physical device. 
 A GitHub Actions workflow builds a debug APK automatically when code is pushed. Download the APK from the workflow's Artifacts section, install it, open Steam AI Blocker, and enable its Accessibility service.
 
 The service reads visible accessibility text and adds a blocking overlay. It does not click, type, or control Steam.
+
+## Build fix
+The accessibility service description is stored in an Android string resource and referenced from the service XML configuration.
